@@ -23,8 +23,3 @@ cd frontend && npm install && npm run dev
 ```
 
 Check: `curl localhost:8000/api/health` returns `{"status":"ok"}`.
-
-## AI Usage
-- **Tools:** Claude Code.
-- **Tasks:** _(fill in as the project grows)_
-- **Verification:** _(how I checked and changed the output)_
