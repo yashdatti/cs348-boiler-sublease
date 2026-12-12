@@ -28,7 +28,6 @@ A web app where Purdue students post, search and manage apartment subleases.
 - **Project setup:** I used AI for help with imports, installing dependencies, and connecting the React, FastAPI and PostgreSQL pieces.
 - **React syntax:** I'm new to this tech stack, so I used AI for help with React and TypeScript syntax. Along the way I learned how state, useEffect and re-rendering work.
 - **Learning pattern:** I'd get AI's help with one endpoint, understand how it worked, then use that knowledge to build the other endpoints and functions myself.
-- **Stage 3:** AI explained where SQL injection could happen in my app, helped me choose the index and its column order, and explained transactions and isolation levels.
 - **Verification:** I ran the queries and EXPLAIN myself in psql, tested the app and injection strings by hand, and checked the official psycopg and PostgreSQL documentation.
 - **Changed or rejected:** AI once wrote a much larger Stage 3 change into my project. I reverted it to keep code I fully understand.
 
