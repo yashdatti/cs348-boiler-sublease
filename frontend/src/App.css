@@ -1,0 +1,104 @@
+/* Simple styles for Boiler Sublease. Replaces the Vite template's demo styles. */
+
+.app {
+  text-align: left; /* index.css centers everything by default */
+  padding: 0 24px 48px;
+}
+
+.app h1 {
+  text-align: center;
+}
+
+/* Filters on the left, listing cards on the right. */
+.layout {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+  margin-top: 16px;
+}
+
+.filters {
+  flex: 0 0 260px;
+  position: sticky;
+  top: 16px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+}
+
+.filters h2 {
+  margin-bottom: 12px;
+}
+
+.filters label,
+.filters fieldset {
+  display: block;
+  margin-bottom: 14px;
+  font-size: 15px;
+  color: var(--text-h);
+}
+
+.filters select,
+.filters input[type='number'] {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 4px;
+  padding: 6px 8px;
+}
+
+.filters fieldset {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.filters fieldset label {
+  margin: 4px 0;
+  font-weight: normal;
+}
+
+.rent-row {
+  display: flex;
+  gap: 8px;
+}
+
+.results {
+  flex: 1;
+  min-width: 0;
+}
+
+.results-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin: 12px 0;
+}
+
+.card h3 {
+  margin: 0 0 6px;
+  color: var(--text-h);
+}
+
+.muted {
+  color: var(--text);
+}
+
+/* Stack the panel above the cards on narrow screens. */
+@media (max-width: 800px) {
+  .layout {
+    flex-direction: column;
+  }
+  .filters {
+    position: static;
+    flex: none;
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
